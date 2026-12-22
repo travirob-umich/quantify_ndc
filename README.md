@@ -1,0 +1,1 @@
+This respository takes an iterable containing NDC's and returns a csv containing the string package description from FDA and discrete dose unit features using LLM.
